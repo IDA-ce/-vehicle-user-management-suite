@@ -56,10 +56,6 @@ g++ -std=c++17 main.cpp -Imodels -Iutils -o license-center
 - User and vehicle relationship management
 - Lightweight implementation without requiring a database
 
-## 📌 Project Status
-
-Completed
-
 ---
 
 **Developed by IDA-ce**
